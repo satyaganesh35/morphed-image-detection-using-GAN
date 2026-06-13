@@ -1,0 +1,8 @@
+torch
+torchvision
+torchaudio -- index-url https://download.pytorch.org/wh1/cu118
+numpy
+matplotlib
+pillow
+h5py
+scikit-learn
